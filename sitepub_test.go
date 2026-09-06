@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tinywasm/git"
-	"github.com/tinywasm/sitepub"
+	"webtyp.com/git"
+	"webtyp.com/sitepub"
 )
 
 // validAppGo is a site source that sitec compiles: it declares a stylesheet and
@@ -17,8 +17,8 @@ import (
 const validAppGo = `package main
 
 import (
-	"github.com/tinywasm/css"
-	"github.com/tinywasm/html"
+	"webtyp.com/css"
+	"webtyp.com/html"
 )
 
 var styles = css.New(".button { color: blue; }")
@@ -64,15 +64,15 @@ func setupTestBareRemote(t *testing.T) string {
 go 1.25.2
 
 require (
-	github.com/tinywasm/css v0.4.12
-	github.com/tinywasm/html v0.0.17
+	webtyp.com/css v0.4.12
+	webtyp.com/html v0.0.17
 )
-`
+` + webtypReplaces(t)
 	appGo := `package main
 
 import (
-	"github.com/tinywasm/css"
-	"github.com/tinywasm/html"
+	"webtyp.com/css"
+	"webtyp.com/html"
 )
 
 var styles = css.New(".button { color: red; }")

@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/tinywasm/git"
+	"webtyp.com/git"
 )
 
 const (

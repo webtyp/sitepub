@@ -62,7 +62,7 @@ git config.
 - The `sitec` binary on `PATH` (or in `$GOPATH/bin` / `~/go/bin`): the site is
   built by running `sitec build`, so the publisher gets exactly the artifact a
   human or a CI would get, and a build failure is an exit code.
-- `git` on `PATH`. Workflow-level git goes through `github.com/tinywasm/devflow`.
+- `git` on `PATH`. Workflow-level git goes through `webtyp.com/devflow`.
 
 ## Upstream gaps
 
