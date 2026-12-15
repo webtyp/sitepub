@@ -2,7 +2,7 @@ module webtyp.com/sitepub
 
 go 1.25.2
 
-require webtyp.com/git v0.0.8
+require webtyp.com/git v0.0.11
 
 require (
 	golang.org/x/sys v0.47.0 // indirect
