@@ -4,5 +4,5 @@ golang.org/x/term v0.45.0 h1:NwWyBmoJCbfTHpxrWoZ9C6/VxOf7ic219I8xZZFdrf0=
 golang.org/x/term v0.45.0/go.mod h1:9aqxs0blBcrm/n0L9QW0aRVD+ktan8ssZromtqJC43w=
 webtyp.com/command v0.0.4 h1:9pHoDJ4rc1H+WJuElfhv2AC287dTjB5d5eTenMUrlWM=
 webtyp.com/command v0.0.4/go.mod h1:MArpg+zHCL+Z/P6ziobR7/8i06DxM3XAJzEQAOgRjgM=
-webtyp.com/git v0.0.11 h1:/eocaHI305RhJdq1BeDzJEk9SIcBHRIje5FaEJANhrM=
-webtyp.com/git v0.0.11/go.mod h1:aiozZY7MqZxZVETZERjGxJXL+K4j/1ksECBofqZkM8Y=
+webtyp.com/git v0.0.12 h1:RmAUmsdWA2K/Qr16WPIdGscStbrcaZw6xyFBZwLDEac=
+webtyp.com/git v0.0.12/go.mod h1:aiozZY7MqZxZVETZERjGxJXL+K4j/1ksECBofqZkM8Y=
